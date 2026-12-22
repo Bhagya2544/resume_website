@@ -1,20 +1,30 @@
+
 $(document).ready(function() {
 
-    // Contact form submission
     $("#contactForm").submit(function(event) {
 
         event.preventDefault();
 
-        let name = $("#name").val();
-        let email = $("#email").val();
-        let message = $("#message").val();
+        let name = $("#name").val().trim();
+        let email = $("#email").val().trim();
+        let message = $("#message").val().trim();
+
+        if (name === "" || email === "" || message === "") {
+            $("#result").html(
+                "<p style='color:red;'>Please fill all the fields.</p>"
+            );
+            return;
+        }
 
         $("#result").html(
-            "<h3>Thank You, " + $("<div>").text(name).html() +
-            "!</h3><p>Your message has been received.</p>"
+            "<h3>Thank You, " +
+            $("<div>").text(name).html() +
+            "!</h3>" +
+            "<p>Your message has been received successfully.</p>"
         );
 
         $("#contactForm")[0].reset();
+
     });
 
 });

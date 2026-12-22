@@ -1,10 +1,13 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
+
+    <title>Contact Me - Bhagyashri</title>
 
     <style>
         * {
@@ -23,15 +26,18 @@
             background: linear-gradient(135deg, #141e46, #6546a5);
             color: white;
             text-align: center;
-            padding: 40px;
-            font-size: 30px;
-            font-weight: bold;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
         }
 
         nav {
             background: #101a38;
             text-align: center;
-            padding: 20px;
+            padding: 18px;
         }
 
         nav a {
@@ -46,47 +52,50 @@
         }
 
         .container {
-            max-width: 990px;
-            margin: 32px auto;
             background: white;
+            max-width: 650px;
+            margin: 40px auto;
             padding: 35px;
             border-radius: 15px;
             box-shadow: 0 4px 15px rgba(20,30,70,0.15);
         }
 
         h2 {
+            text-align: center;
             color: #34276f;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
         label {
             display: block;
-            margin-bottom: 15px;
-            font-size: 18px;
+            font-weight: bold;
+            margin: 15px 0 8px;
         }
 
         input, textarea {
             width: 100%;
             padding: 13px;
-            margin-top: 12px;
-            margin-bottom: 15px;
             border: 1px solid #bbb;
-            border-radius: 6px;
-            font-size: 16px;
+            border-radius: 7px;
+            font-size: 15px;
         }
 
         textarea {
-            height: 110px;
+            height: 130px;
+            resize: vertical;
         }
 
         button {
+            display: block;
+            margin: 25px auto 0;
+            padding: 14px 30px;
             background: linear-gradient(135deg, #6546a5, #34276f);
             color: white;
-            padding: 14px 28px;
             border: none;
-            border-radius: 7px;
-            cursor: pointer;
+            border-radius: 25px;
             font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
         }
 
         button:hover {
@@ -94,15 +103,40 @@
         }
 
         #result {
-            margin-top: 20px;
+            text-align: center;
             color: #34276f;
+            margin-top: 22px;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #101a38;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .container {
+                margin: 20px;
+                padding: 25px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <header>CONTACT ME</header>
+    <header>
+        <h1>Contact Me</h1>
+        <p>Get in Touch With Me</p>
+    </header>
 
     <nav>
         <a href="index.html">Home</a>
@@ -113,21 +147,22 @@
 
     <div class="container">
 
-        <h2>Get in Touch</h2>
+        <h2>Send Me a Message</h2>
 
         <form id="contactForm">
 
-            <label>Name:
-                <input type="text" id="name" required>
-            </label>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
 
-            <label>Email:
-                <input type="email" id="email" required>
-            </label>
+            <label for="email">Your Email:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
 
-            <label>Message:
-                <textarea id="message" required></textarea>
-            </label>
+            <label for="message">Your Message:</label>
+            <textarea id="message"
+                      placeholder="Write your message here"
+                      required></textarea>
 
             <button type="submit">Send Message</button>
 
@@ -137,10 +172,15 @@
 
     </div>
 
+    <footer>
+        <p>© 2026 Bhagyashri Kumasagi | My Personal Website</p>
+    </footer>
+
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="javascript/script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
+
 
 
