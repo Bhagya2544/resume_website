@@ -24,7 +24,7 @@ $(document).ready(function() {
     "<p>Website: <a href='https://bhagya2544.github.io/resume_website/'>https://bhagya2544.github.io/resume_website/</a></p>"
 );
 
-        $("#contactForm")[0].reset();
+        
 
     });
 
