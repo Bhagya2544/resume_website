@@ -16,12 +16,13 @@ $(document).ready(function() {
             return;
         }
 
-        $("#result").html(
-            "<h3>Thank You, " +
-            $("<div>").text(name).html() +
-            "!</h3>" +
-            "<p>Your message has been received successfully.</p>"
-        );
+       $("#result").html(
+    "<h3>Thank You, " +
+    $("<div>").text(name).html() +
+    "!</h3>" +
+    "<p>Your message has been submitted successfully.</p>" +
+    "<p>Website: <a href='https://bhagya2544.github.io/resume_website/'>https://bhagya2544.github.io/resume_website/</a></p>"
+);
 
         $("#contactForm")[0].reset();
 
