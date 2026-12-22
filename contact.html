@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f5ff;
+            color: #26304a;
+        }
+
+        header {
+            background: linear-gradient(135deg, #141e46, #6546a5);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #101a38;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c5aaff;
+        }
+
+        .container {
+            max-width: 990px;
+            margin: 32px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(20,30,70,0.15);
+        }
+
+        h2 {
+            color: #34276f;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            margin-top: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 110px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #6546a5, #34276f);
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #141e46;
+        }
+
+        #result {
+            margin-top: 20px;
+            color: #34276f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>CONTACT ME</header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Get in Touch</h2>
+
+        <form id="contactForm">
+
+            <label>Name:
+                <input type="text" id="name" required>
+            </label>
+
+            <label>Email:
+                <input type="email" id="email" required>
+            </label>
+
+            <label>Message:
+                <textarea id="message" required></textarea>
+            </label>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="javascript/script.js"></script>
+
+</body>
+</html>
+
+

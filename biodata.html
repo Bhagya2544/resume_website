@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Bio-data</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f5ff;
+    color: #26304a;
+}
+
+header {
+    background: linear-gradient(135deg, #141e46, #6546a5);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #e3ddff;
+}
+
+nav {
+    background: #101a38;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c5a8ff;
+}
+
+.bio {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(40,35,90,0.12);
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #51368c;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e1d9f5;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.detail {
+    background: #f4f1fc;
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #6546a5;
+}
+
+.detail b {
+    color: #51368c;
+}
+
+ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.address {
+    background: #f4f1fc;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #6546a5;
+}
+
+footer {
+    background: #101a38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    .bio {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MY BIO-DATA</h1>
+    <p>Personal Information</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="bio">
+
+    <section>
+        <h2>Personal Information</h2>
+
+        <div class="details">
+
+            <div class="detail">
+                <b>Full Name</b>
+                <p>Bhagyashri Kumasagi</p>
+            </div>
+
+            <div class="detail">
+                <b>Date of Birth</b>
+                <p>10/07/2006</p>
+            </div>
+
+            <div class="detail">
+                <b>Gender</b>
+                <p>Female</p>
+            </div>
+
+            <div class="detail">
+                <b>Nationality</b>
+                <p>Indian</p>
+            </div>
+
+            <div class="detail">
+                <b>Languages Known</b>
+                <p>Kannada & English</p>
+            </div>
+
+            <div class="detail">
+                <b>Occupation</b>
+                <p>Student</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Reading Books</li>
+            <li>Listening to Music</li>
+            <li>Learning New Technologies</li>
+        </ul>
+    </section>
+
+    <section>
+    <h2>Address</h2>
+    <div class="address">
+        <p>Yaragal BK, Taluk: Sindagi, District: Vijayapura, Karnataka</p>
+    </div>
+</section>
+    <div style="text-align:center; margin-top:25px;">
+    <a href="contact.html"
+       style="display:inline-block;
+       background:linear-gradient(135deg,#6546a5,#34276f);
+       color:white;
+       padding:14px 30px;
+       border-radius:30px;
+       text-decoration:none;
+       font-weight:bold;">
+       Contact Me →
+    </a>
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 Bhagyashri Kumasagi</p>
+</footer>
+
+</body>
+</html>
